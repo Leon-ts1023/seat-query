@@ -237,7 +237,7 @@ const seatData = [
   {"name": "刘洋", "table": "25", "note": "KESSLER"},
   {"name": "雷蕾", "table": "22", "note": "常州凯鹏"},
   {"name": "陈超", "table": "22", "note": "贵州轮胎"},
-  {"name": "陆玲", "table": "22", "note": "珠海市椿"},
+  {"name": "陆玲", "table": "22", "note": "珠海椿田"},
   {"name": "廖华伦", "table": "17", "note": "珠海机械厂"},
   {"name": "招宽桥", "table": "25", "note": "上海红箭"},
   {"name": "宇世兵", "table": "15", "note": "武汉港迪"},
