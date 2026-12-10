@@ -26,7 +26,7 @@ const seatData = [
   {"name": "欧阳本秀", "table": "17", "note": "三一海工"},
   {"name": "段益中", "table": "18", "note": "三一海工"},
   {"name": "宋子鹏", "table": "19", "note": "三一海工"},
-  {"name": "杨桂彬", "table": "11", "note": "三一海工"},
+  {"name": "杨桂斌", "table": "11", "note": "三一海工"},
   {"name": "王普", "table": "三楼自助餐厅", "note": "三一海工"},
   {"name": "王绘洋", "table": "21", "note": "三一海工"},
   {"name": "褚显政", "table": "21", "note": "三一海工"},
