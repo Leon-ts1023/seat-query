@@ -84,7 +84,7 @@ const seatData = [
   {"name": "陶家云", "table": "7", "note": "连山鸿星"},
   {"name": "陈衡", "table": "26", "note": "连山鸿星"},
   {"name": "毛中云", "table": "1", "note": "长沙科美"},
-  {"name": "吴正晃 文柱", "table": "12", "note": "长沙科美"},
+  {"name": "吴正晃", "table": "12", "note": "长沙科美"},
   {"name": "李伟晨", "table": "2", "note": "西门子"},
   {"name": "陈钱春", "table": "2", "note": "西门子"},
   {"name": "唐春林", "table": "1", "note": "江苏上上"},
